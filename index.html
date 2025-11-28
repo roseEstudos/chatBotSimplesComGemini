@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Integração com Gemini</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <section class="section">
+        <div class="container">
+            <h1 class="title is-2 has-text-centered">Pergunte qualquer coisa para a IA!</h1>
+            <form class="mb-5">
+                <div class="field has-addons">
+                    <div class="control is-expanded">
+                        <input class="input is-medium" type="text" id="pergunta"
+                            placeholder="Digite sua recomendação..." required>
+                    </div>
+                    <div class="control">
+                        <button class="button is-info is-medium" id="btnEnviar" type="submit">Enviar</button>
+                    </div>
+                </div>
+            </form>
+
+            <progress id="carregando" class="progress is-medium is-dark" max="100">45%</progress>
+
+            <div class="box" id="resposta"></div>
+        </div>
+    </section>
+
+    <script src="./js/script.js"></script>
+</body>
+
+</html>
